@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+*{
+    font-family: "Shadows Into Light", cursive;
+}
+
+body{
+    background-color: #673AB7;
+
+}
+
+main{
+   
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main > form{
+    background-color: rgb(213, 226, 238);
+    height: 320px;
+    width: 60%;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    gap: 15px;
+}
+
+main > form > h2{
+    color: #673AB7;
+}
+
+.formulario-campos{
+    border:2px solid #9575CD;
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    height: 25px;
+    gap: 5px;
+}
+
+.campo-selecione {
+    border:2px solid #9575CD;
+    height: 30px;
+    background-color:rgb(228, 227, 227);
+    border-radius:5%;
+}
+.campo-selecione{
+    width: 80%;
+}
+
+.formulario-botao-calcular {
+    background-color: blueviolet;
+    border-radius:5%;
+    border: none;
+    height: 35px;
+    width: 70%;
+    color: white;
+    font-size:small;
+}
+
+.formulario-campos > input{
+    border:none;
+    height: 35px;
+    background-color:rgb(228, 227, 227);
+    border-radius:5%;
+}
+
